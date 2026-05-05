@@ -1,0 +1,11 @@
+{
+  "name": "stay-humble-eehhh",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node backend/index.js",
+    "build": "cd frontend && npm run build"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
